@@ -81,7 +81,7 @@ Una orden se asocia a un vehículo y puede incluir un conductor asignado.
 
 ### 1️⃣ Descargar el proyecto
 ```bash
-git clone https://github.com/tuusuario/rapidexpress.git
+git https://github.com/SantiagoCastro07/rapidexpressSantiagoCastroYNicolasHernandez
 cd rapidexpress
 ```
 
@@ -143,19 +143,6 @@ sudo systemctl reload apache2
 ```
 
 ---
-
-### 4️⃣ Configuración de la Base de Datos
-
-**➤ Crear base de datos en la nube**  
-(Supabase, ElephantSQL, Neon, AWS RDS, etc.)
-
-**➤ Ejecutar los scripts SQL del proyecto:**
-```bash
-psql -h HOST -U USUARIO -d BASE -f sql/00_create_tables.sql
-psql -h HOST -U USUARIO -d BASE -f sql/01_insert_data.sql
-psql -h HOST -U USUARIO -d BASE -f sql/02_views.sql
-psql -h HOST -U USUARIO -d BASE -f sql/03_triggers.sql
-```
 
 **➤ Configurar credenciales dentro del proyecto**
 (Ejemplo para PHP en `config/db.php`):

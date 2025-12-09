@@ -31,8 +31,9 @@ public class Main {
     private static final RutaServicio rutaServ = new RutaServicio();
     private static final ReporteServicio reporteServ = new ReporteServicio();
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws SQLException {
         printlnBanner();
+        mostrarDashboard();
         while (true) {
             try {
                 mostrarMenuPrincipal();
@@ -677,6 +678,8 @@ public class Main {
     private static void reporteResumenGeneral() throws SQLException {
         reporteServ.reporteResumenGeneral();
     }
+    
+    
 
     private static void exportarAuditoria() throws SQLException {
         System.out.println("\n--- EXPORTAR AUDITORÍA ---");
@@ -696,7 +699,13 @@ public class Main {
         System.out.println("║        BIENVENIDO A RAPIDEXPRESS - SISTEMA DE GESTIÓN          ║");
         System.out.println("╚════════════════════════════════════════════════════════════════╝\n");
     }
+    
+    
+    private static void mostrarDashboard() throws SQLException {
+        reporteServ.mostrarDashboard();
+    }
 
+    
     private static String readLine(String prompt) {
         System.out.print(prompt);
         return sc.nextLine().trim();

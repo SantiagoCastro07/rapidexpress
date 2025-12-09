@@ -323,4 +323,24 @@ public class ReporteServicio {
             "Resumen general del sistema"
         );
     }
+    
+    
+        public void mostrarDashboard() throws SQLException {
+        int vehiculosDisponibles = vehiculoDAO.listarPorEstado("Disponible").size();
+        int conductoresActivos = conductorDAO.listarPorEstado("Activo").size();
+        int paquetesEnTransito = paqueteDAO.listarPorEstado("En Transito").size();
+
+
+        System.out.println("\n        DASHBOARD - ESTADÍSTICAS EN TIEMPO REAL                 ");
+        System.out.println();
+        System.out.println("  VEHÍCULOS DISPONIBLES:   " + vehiculosDisponibles);
+        System.out.println();
+        System.out.println("  CONDUCTORES ACTIVOS:     " + conductoresActivos);
+        System.out.println();
+        System.out.println("  PAQUETES EN TRÁNSITO:    " + paquetesEnTransito);
+        System.out.println();
+        System.out.println("================================================================\n");
+
+    }
+    
 }
